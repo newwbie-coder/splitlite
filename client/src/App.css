@@ -1,0 +1,138 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: #102a43;
+  background: #f5f7fb;
+  line-height: 1.45;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, #dbeafe, transparent 40%),
+    radial-gradient(circle at top right, #fce7f3, transparent 35%),
+    #f5f7fb;
+}
+
+.page {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+.hero h1 {
+  margin: 0 0 0.25rem;
+  font-size: 2rem;
+}
+
+.hero p {
+  margin: 0 0 1.25rem;
+  color: #486581;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 860px) {
+  .grid { grid-template-columns: 1fr 1.2fr; }
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #d9e2ec;
+  border-radius: 16px;
+  padding: 1.1rem 1.2rem 1.3rem;
+  box-shadow: 0 10px 30px rgba(16, 42, 67, 0.06);
+}
+
+.card h2, .card h3 { margin-top: 0; }
+
+.muted { color: #627d98; }
+
+.banner.error {
+  background: #ffe3e3;
+  color: #c92a2a;
+  border: 1px solid #ffc9c9;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+.list.plain li + li { border-top: 1px solid #eef2f6; }
+
+.row {
+  width: 100%;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.75rem 0.85rem;
+  margin-bottom: 0.5rem;
+  border-radius: 12px;
+  border: 1px solid #d9e2ec;
+  background: #fff;
+  cursor: pointer;
+}
+
+.row.active {
+  border-color: #3b82f6;
+  background: #eff6ff;
+}
+
+.expense {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.65rem 0;
+}
+
+.form {
+  display: grid;
+  gap: 0.7rem;
+  margin: 1rem 0 1.25rem;
+}
+
+label {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+input, select, button {
+  font: inherit;
+}
+
+input, select {
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #bcccdc;
+  border-radius: 10px;
+  background: #fff;
+}
+
+button[type="submit"] {
+  justify-self: start;
+  padding: 0.65rem 1rem;
+  border: none;
+  border-radius: 999px;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover { background: #1d4ed8; }
+
+.pos { color: #087f5b; font-weight: 600; }
+.neg { color: #c92a2a; font-weight: 600; }
