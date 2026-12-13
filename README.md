@@ -82,6 +82,8 @@ Expenses, balances, and settle-up suggestions:
 
 ![Balances view](docs/screenshot-balances.png)
 
+Short usage walkthrough (create group → add expenses → balances): see `docs/USAGE.md`.
+
 ## Code0 usage (required)
 
 During development I used Frigga’s **Code0** VS Code extension for the tasks below. For each one I also verified the result myself.
